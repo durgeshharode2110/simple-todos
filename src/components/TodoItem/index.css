@@ -1,0 +1,31 @@
+.delete-btn{
+    border: #ff0b37 2px solid;
+    border-radius:8px;
+    color:#ff0b37;
+    font-family:'roboto';
+    font-weight:500;
+    margin-left:30px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.todo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.btn-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.todo-text{
+    color:#000000;
+    font-family:'roboto';
+    font-weight:bold;
+    font-size:20px;
+    text-align:center;
+}

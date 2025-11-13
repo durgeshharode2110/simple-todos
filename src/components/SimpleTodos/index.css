@@ -1,0 +1,23 @@
+.todo-container-bg {
+  background-color: #ffc2a0;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.todo-card {
+  background-color: #ffffff;
+  padding: 50px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin:10px;
+}
+
+.todo-heading {
+  color: #ff8542;
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  font-size: 40px;
+  text-align: center;
+}
